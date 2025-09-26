@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFAAC MOBILE BANKING</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="input"> 
+        <h1 class="font" id="title">NFAAC MOBILE BANKING</h1>
+        <marquee behavior="" direction="left">Welcome to NFAAC Mobile Banking App🤗</marquee>
+        <p class="font">Online Transfer and Payment Services</p>
+        <form>
+          <input
+            type="number"
+            placeholder="enter your account number"
+            id="acctNumInput"
+            required
+          /><br />
+          <br />
+          <input
+            type="number"
+            placeholder="enter 4 digits pin"
+            id="acctPinInput"
+            required
+          /><br /><br />
+          <button class="proceed" id="submit">proceed</button><br /><br />
+          <label class="font" for="">Don't have an account yet? Register</label>
+        </form>
+
+        <div id="dashBoard" class="hidden">
+          <h2>Hello!🤗</h2>
+          <p id="welcomeMsg"></p>
+          <p>What do want to do today?</p>
+          <button id="dataBtn">Buy Data📳</button>
+          <button id="withdrawalBtn">Withdraw</button>
+          <button id="transferBtn">Transfer</button>
+          <button id="LogoutBtn">Logout</button>
+        </div>
+      </div> 
+
+      <div id="WithdrawModal" class="modal hidden">
+        <div class="modal-content">
+          <h3>Withdraw Money</h3>
+          <label for="withdrawAmount">Amount to withdraw</label>
+          <input type="number" placeholder="Enter amount" id="withdrawAmount" />
+          <p id="balanceOutput">Your current balance is #0</p>
+          <p id="withdrawMessage" class="message"></p>
+          <button id="confirmWithdraw">Withdraw</button>
+          <button id="closeWithdraw">close</button>
+        </div>
+      </div>
+
+      <div id="transferModal" class="modal  hidden ">
+        <div class="modal-content">
+      
+          <h3>Transfer Money</h3>
+          <label for="recipientAcct">Enter Recipient Account Number</label>
+          <input type="number" placeholder="enter recipient account number" id="recipientAcct">
+          <label for="transferAmount">Amount to Transfer</label>
+          <input type="number" placeholder="Enter amount" id="transferAmount" />
+          <button id="confirmTransfer">Transfer</button>
+        
+          <p id="transferMessage" class="message"></p>
+          <button id="closeTransfer">close</button>
+        </div>
+      </div>
+
+
+       
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
